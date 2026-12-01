@@ -1,14 +1,11 @@
-# Mogadiscio '93 · Black Hawk Down
+Black Hawk Down
+
+Modalidad: RTS
 
 Juego táctico en tiempo real con pausa sobre la batalla de Mogadiscio del 3 y 4 de octubre de 1993.
-Lo hago yo, Jesús Navas Aller, bajo el nombre de **Épsilon Games Studio**.
 
-Mandas a los Rangers y a los Delta calle a calle: los mueves por puntos, los pones a cubierto, pides
-pasadas de Little Bird, cargas con los heridos y, si hace falta, con los muertos, porque aquí no se deja
-a nadie atrás. La campaña sigue la cronología real, desde la Operación Irene hasta la Milla, y hay un
-tutorial en la base de la Task Force Ranger para aprender a jugar antes de salir.
+Autor: Jesús Navas Aller, bajo el nombre de **Épsilon Games Studio**.
 
-Se juega en el navegador, tanto en el ordenador como en el móvil en vertical.
 
 ---
 
@@ -76,7 +73,7 @@ BHD/
 
 ### El JavaScript, por carpetas
 
-| Carpeta | Qué hay |
+| Carpeta | 
 |---|---|
 | `core/` | Configuración, aleatorio con semilla, estado de la partida, modelos, guardado, bucle principal y arranque |
 | `render/` | three.js: renderer, sol y hora del día, luces, sombras, LOD, batches de soldados, postproceso y cámara |
